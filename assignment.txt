@@ -7,9 +7,9 @@ Components are small, independent parts of a website. For example, a navbar, but
 3. Props
 Props are used to pass data from one component to another. They help components share information and display different content without rewriting code.
 4. State
-
+State refers to the current position of component that allows to keep track of it.
 5. JavaScript (JS)
-
+Javascript is a programming language for making websites. 
 6. Functions
 7. UI (User Interface)
 8. Forms
