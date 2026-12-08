@@ -1,0 +1,35 @@
+SOSYNC 
+Q1. What is the project ?
+Q2. What is the use of the Project ?
+Q3. Five Functionalities of Project ?
+destructuring,search,sort,map,reduce,slice,filter,spread
+checklist  : routing, notification, global state management, database connection.
+
+1. SOSYNC is the SMART EMERGENCY REPORT SYSTEM which helps during emergencies.
+It helps users to access emergency services and helps the users to manage emergency related stuff more easily.
+
+2. USE OF PROJECT : It helps user to report emergency and manage accordingly much conveniently.
+Also users can say whether which hospital is near to the location or user can already assign their rooms or wards if theres vacancy,
+and for officers they can track the location where the ambulance reached whether it dispatched or not or case is solved or not. 
+
+3. FUNCTIONALITIES OF PROJECT : 
+1. Search and filter : Helps users to search info such as nearby hospitals or emergency records.
+
+2. Sorting : used to arrange data in a order by emergency reports by date or priority.
+
+3. map : map() used to display multiple records. SOSYNC has a map feature to show loactions of emergency services.
+
+4. Notifications: alerts users about emergencies and request status.
+
+5. Global State Management : shares important data between diff components without passing props again n again.
+
+6. Slice : display only a portion of data. for eg showing only limited num of emergencies on one page.
+
+7. filter : helps users find sepcific records based on conditions.
+
+8. reduce: used to calculate a single val from multiple records. for eg calculating tot num of emergencies .
+
+9. database connection : stores nd retrieves info like users, hospitals and vehicles.
+
+10. Destructuring : used to extract specific values from objects or arrays.
+for eg get details like users name, emergency type, location or status.
